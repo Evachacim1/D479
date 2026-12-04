@@ -1,14 +1,225 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Places to Stay | Taniti</title><style>
-*{box-sizing:border-box}body{margin:0;background:#eee;color:#222;font:16px Arial,sans-serif;line-height:1.5}
-.wrap{max-width:1100px;margin:20px auto;padding:0 16px}header,main,footer{border:2px solid #666;background:#fff}
-header{padding:18px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.brand{display:flex;gap:10px;align-items:center}.logo{border:2px solid #777;border-radius:50%;padding:8px;font-size:25px}
-h1,h2,h3,p{margin-top:0}.brand h1{margin:0}.brand p{margin:0;font-size:13px}
-nav{display:flex;flex-wrap:wrap}nav a{padding:8px 10px;border:1px solid #aaa;background:#eee;color:#222;text-decoration:none;font-size:14px}
-main{border-top:0;padding:24px}.intro{background:#e8e8e8;border:1px solid #999;padding:22px;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:#f5f5f5;border:1px solid #888;border-radius:8px;padding:16px}
-.placeholder{height:90px;border:1px solid #aaa;background:#e5e5e5;display:grid;place-items:center;color:#555;margin-bottom:12px;font-size:13px}
-.button{display:inline-block;margin-top:8px;padding:8px 14px;border:1px solid #555;background:#e5e5e5;color:#222;text-decoration:none;font-weight:bold}
-.breadcrumb{font-size:13px;margin-bottom:12px}footer{border-top:0;background:#ddd;padding:15px;display:flex;justify-content:space-between;flex-wrap:wrap;font-size:14px}
-@media(max-width:700px){.grid{grid-template-columns:1fr}main{padding:14px}}
-</style></head><body><div class="wrap"><header><div class="brand"><span class="logo">♧</span><div><h1>Taniti</h1><p>Paradise Awaits</p></div></div><nav><a href="index.html">Home</a><a href="things-to-do.html">Things to Do</a><a href="places-to-stay.html">Places to Stay</a><a href="dining.html">Dining</a><a href="transportation.html">Transportation</a><a href="visitor-information.html">Visitor Info</a></nav></header><main><div class="breadcrumb"><a href="index.html">Home</a> / Places to Stay</div><section class="intro"><h2>Places to Stay</h2><p>Review accommodation options and consider which type best fits your trip.</p></section><section class="grid"><article class="card"><div class="placeholder">Image / content placeholder</div><h3>Hotels</h3><p>Explore hotel accommodation options.</p><ul><li>Family-owned hotels</li><li>Tourist lodging is regulated and inspected</li></ul></article><article class="card"><div class="placeholder">Image / content placeholder</div><h3>Resorts</h3><p>Consider resort accommodation for your stay.</p><ul><li>Four-star resort options are available</li><li>Compare location and amenities</li></ul></article><article class="card"><div class="placeholder">Image / content placeholder</div><h3>Hostels</h3><p>Review budget-oriented accommodation.</p><ul><li>Hostel accommodation is available</li><li>Check suitability for your group</li></ul></article><article class="card"><div class="placeholder">Image / content placeholder</div><h3>Bed and Breakfasts</h3><p>Explore smaller, locally operated accommodation.</p><ul><li>Family-owned lodging options</li><li>Consider location and travel needs</li></ul></article></section><p style="font-size:13px;color:#555">Low-fidelity wireframe: gray areas are content/image placeholders.</p><a class="button" href="index.html">← Return to Home</a></main><footer><span>Taniti Tourism Website · Wireframe</span><span>Contact · FAQs · Travel Tips</span></footer></div></body></html>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Places to Stay | Taniti</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #eee;
+            color: #222;
+            font: 16px Arial, sans-serif;
+            line-height: 1.5
+        }
+
+        .wrap {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 0 16px
+        }
+
+        header,
+        main,
+        footer {
+            border: 2px solid #666;
+            background: #fff
+        }
+
+        header {
+            padding: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap
+        }
+
+        .brand {
+            display: flex;
+            gap: 10px;
+            align-items: center
+        }
+
+        .logo {
+            border: 2px solid #777;
+            border-radius: 50%;
+            padding: 8px;
+            font-size: 25px
+        }
+
+        h1,
+        h2,
+        h3,
+        p {
+            margin-top: 0
+        }
+
+        .brand h1 {
+            margin: 0
+        }
+
+        .brand p {
+            margin: 0;
+            font-size: 13px
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap
+        }
+
+        nav a {
+            padding: 8px 10px;
+            border: 1px solid #aaa;
+            background: #eee;
+            color: #222;
+            text-decoration: none;
+            font-size: 14px
+        }
+
+        main {
+            border-top: 0;
+            padding: 24px
+        }
+
+        .intro {
+            background: #e8e8e8;
+            border: 1px solid #999;
+            padding: 22px;
+            margin-bottom: 20px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px
+        }
+
+        .card {
+            background: #f5f5f5;
+            border: 1px solid #888;
+            border-radius: 8px;
+            padding: 16px
+        }
+
+        .placeholder {
+            height: 90px;
+            border: 1px solid #aaa;
+            background: #e5e5e5;
+            display: grid;
+            place-items: center;
+            color: #555;
+            margin-bottom: 12px;
+            font-size: 13px
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 8px 14px;
+            border: 1px solid #555;
+            background: #e5e5e5;
+            color: #222;
+            text-decoration: none;
+            font-weight: bold
+        }
+
+        .breadcrumb {
+            font-size: 13px;
+            margin-bottom: 12px
+        }
+
+        footer {
+            border-top: 0;
+            background: #ddd;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            font-size: 14px
+        }
+
+        @media(max-width:700px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+
+            main {
+                padding: 14px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div class="brand"><span class="logo">♧</span>
+                <div>
+                    <h1>Taniti</h1>
+                    <p>Paradise Awaits</p>
+                </div>
+            </div>
+            <nav><a href="index.html">Home</a><a href="things-to-do.html">Things to Do</a><a
+                    href="places-to-stay.html">Places to Stay</a><a href="dining.html">Dining</a><a
+                    href="transportation.html">Transportation</a><a href="visitor-information.html">Visitor Info</a>
+            </nav>
+        </header>
+        <main>
+            <div class="breadcrumb"><a href="index.html">Home</a> / Places to Stay</div>
+            <section class="intro">
+                <h2>Places to Stay</h2>
+                <p>Review accommodation options and consider which type best fits your trip.</p>
+            </section>
+            <section class="grid">
+                <article class="card">
+                    <div class="placeholder">Image / content placeholder</div>
+                    <h3>Hotels</h3>
+                    <p>Explore hotel accommodation options.</p>
+                    <ul>
+                        <li>Family-owned hotels</li>
+                        <li>Tourist lodging is regulated and inspected</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <div class="placeholder">Image / content placeholder</div>
+                    <h3>Resorts</h3>
+                    <p>Consider resort accommodation for your stay.</p>
+                    <ul>
+                        <li>Four-star resort options are available</li>
+                        <li>Compare location and amenities</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <div class="placeholder">Image / content placeholder</div>
+                    <h3>Hostels</h3>
+                    <p>Review budget-oriented accommodation.</p>
+                    <ul>
+                        <li>Hostel accommodation is available</li>
+                        <li>Check suitability for your group</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <div class="placeholder">Image / content placeholder</div>
+                    <h3>Bed and Breakfasts</h3>
+                    <p>Explore smaller, locally operated accommodation.</p>
+                    <ul>
+                        <li>Family-owned lodging options</li>
+                        <li>Consider location and travel needs</li>
+                    </ul>
+                </article>
+            </section>
+            <p style="font-size:13px;color:#555">Low-fidelity wireframe: gray areas are content/image placeholders.</p>
+            <a class="button" href="index.html">← Return to Home</a>
+        </main>
+        <footer><span>Taniti Tourism Website · Wireframe</span><span>Contact · FAQs · Travel Tips</span></footer>
+    </div>
+</body>
+
+</html>
